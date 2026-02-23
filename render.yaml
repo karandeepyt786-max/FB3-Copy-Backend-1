@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: FBNEW3-copy
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
